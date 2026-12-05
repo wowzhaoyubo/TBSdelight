@@ -1,0 +1,20 @@
+pluginManagement {
+    repositories {
+        // ForgeGradle 6.x 只发布在 Forge 官方 maven（坐标 net.minecraftforge.gradle:ForgeGradle）。
+        // 用精确版本号，避免请求 maven-metadata.xml（那个文件会超时 60 秒以上）。
+        maven {
+            name = 'MinecraftForge'
+            url = 'https://maven.minecraftforge.net/'
+        }
+        // Cleanroom 也有 6.0.53 的 pom，作为保险的第二顺位。
+        maven {
+            name = 'Cleanroom'
+            url = 'https://maven.cleanroommc.com'
+        }
+        gradlePluginPortal()
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '0.7.0'
+}

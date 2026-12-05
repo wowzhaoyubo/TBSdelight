@@ -1,0 +1,23 @@
+{
+  "itemGroup.tbsdelight": "TBS Delight",
+  "item.tbsdelight.circuit_flesh": "Circuit Flesh",
+  "item.tbsdelight.null_residue": "Null Residue",
+  "item.tbsdelight.void_eye": "Void Eye",
+  "item.tbsdelight.broken_heart": "Broken Heart",
+  "item.tbsdelight.false_villager_meat": "False Villager Meat",
+  "item.tbsdelight.hetzer_bone": "Hetzer Bone",
+  "item.tbsdelight.circuit_pork": "Circuit Pork",
+  "item.tbsdelight.circuit_stew": "Circuit Stew",
+  "item.tbsdelight.null_soup": "Null Soup",
+  "item.tbsdelight.eye_soup": "Eye Soup",
+  "item.tbsdelight.broken_steak": "Broken Steak",
+  "item.tbsdelight.false_villager_sandwich": "False Villager Sandwich",
+  "item.tbsdelight.bone_broth": "Hetzer Bone Broth",
+  "item.tbsdelight.void_jelly": "Void Jelly",
+  "item.tbsdelight.glitch_cookie": "Glitch Cookie",
+  "item.tbsdelight.nulled_tea": "Nulled Tea",
+  "item.tbsdelight.circuit_bread_slice": "Circuit Bread Slice",
+  "item.tbsdelight.watched_stew": "Watched Stew",
+  "entity.tbsdelight.fractured_one": "Fractured One",
+  "item.tbsdelight.fractured_one_spawn_egg": "Fractured One Spawn Egg"
+}

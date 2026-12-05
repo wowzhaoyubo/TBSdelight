@@ -1,0 +1,56 @@
+# ---- Gradle / 构建产物 ----
+.gradle/
+build/
+build-*/
+out/
+bin/
+
+# ---- IDE ----
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.metadata/
+*.launch
+.factorypath
+
+# ---- 运行时目录 ----
+run/
+run-data/
+run-server/
+logs/
+crash-reports/
+eula.txt
+
+# ---- 本地 maven（Forge userdev jar，约 3 MB，不入库）----
+local-maven/
+
+# ---- 日志 ----
+*.log
+*.log.*
+
+# ---- MDK 模板残留（项目用 README.md）----
+README.txt
+CREDITS.txt
+changelog.txt
+forge*changelog.txt
+
+# ---- 临时脚本产物 ----
+tools/*.png
+tools/*.txt
+__pycache__/
+*.pyc
+
+# ---- OS ----
+Thumbs.db
+desktop.ini
+.DS_Store
+# ---- 含本地绝对路径的探测脚本（不入库）----
+tools/fetch_userdev.py
+tools/verify_jar.py
+
+# ---- MDK 自带的 Forge 许可文件（本项目用 LICENSE）----
+LICENSE.txt

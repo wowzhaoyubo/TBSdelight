@@ -1,0 +1,52 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="TBS 乐事"
+authors="${mod_authors}"
+description='''
+农夫乐事 × The Broken Script 的联动模组。
+
+把 TBS 那些不该存在的东西做成菜：
+Circuit 的碎肉可以炖，Null 的残渣可以煮汤，
+Herobrine 的眼睛能熬出一锅夜视，
+The Broken End 的心脏是终局料理的主料。
+
+每道菜都有代价。吃完记得回头看。
+
+—— 所有食材都只能从 TBS 生物身上获得，
+    没有装 TBS 时本模组安静地待着，不报错、不刷日志。
+'''
+
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+# 农夫乐事：可选。缺席时只是没有砧板/锅的加工路径，食材和料理本身仍然可用。
+[[dependencies.${mod_id}]]
+    modId="farmersdelight"
+    mandatory=false
+    versionRange="[1.20.1,)"
+    ordering="AFTER"
+    side="BOTH"
+
+# The Broken Script：可选。缺席时没有任何生物会掉食材，模组只是一个空厨房。
+[[dependencies.${mod_id}]]
+    modId="thebrokenscript"
+    mandatory=false
+    versionRange="[0.1,)"
+    ordering="AFTER"
+    side="BOTH"

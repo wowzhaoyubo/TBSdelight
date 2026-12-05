@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 300,
+  "experience": 1.5,
+  "ingredients": [
+    {
+      "item": "tbsdelight:false_villager_meat"
+    },
+    {
+      "item": "tbsdelight:false_villager_meat"
+    },
+    {
+      "item": "tbsdelight:circuit_flesh"
+    },
+    {
+      "item": "tbsdelight:null_residue"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "tbsdelight:watched_stew"
+  }
+}

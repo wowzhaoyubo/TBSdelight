@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "tbsdelight:circuit_pork"
+    }
+  ],
+  "result": [
+    {
+      "item": "tbsdelight:circuit_flesh",
+      "count": 2
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

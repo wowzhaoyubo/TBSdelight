@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "tbsdelight:null_residue"
+    },
+    {
+      "item": "tbsdelight:null_residue"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "item": "tbsdelight:void_jelly",
+    "count": 2
+  }
+}
